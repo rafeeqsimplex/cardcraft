@@ -89,7 +89,8 @@
         },
         "platform": {
             "php": "8.3.37"
-        }
+        },
+        "platform-check": false
     },
     "minimum-stability": "stable",
     "prefer-stable": true
