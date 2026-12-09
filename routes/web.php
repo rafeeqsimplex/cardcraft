@@ -7,6 +7,7 @@ use App\Http\Controllers\PublicController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PublicController::class, 'home']);
+Route::get('/_setup/{token}', [\App\Http\Controllers\SetupController::class, 'run']);
 
 Route::middleware('guest')->group(function () {
     Route::get('/login', [AuthController::class, 'showLogin'])->name('login');

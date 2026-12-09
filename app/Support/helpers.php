@@ -6,7 +6,7 @@ use Illuminate\Http\UploadedFile;
 const CARDCRAFT_RESERVED_SLUGS = [
     'admin', 'dashboard', 'login', 'register', 'logout', 'card', 'vcard',
     'track', 'assets', 'uploads', 'config', 'includes', 'database', 'api', 'index',
-    'forgot-password', 'reset-password', 'up', 'storage', 'build', 'robots.txt', 'favicon.ico', 'sitemap.xml',
+    '_setup', 'forgot-password', 'reset-password', 'up', 'storage', 'build', 'robots.txt', 'favicon.ico', 'sitemap.xml',
 ];
 
 function card_url(string $slug): string

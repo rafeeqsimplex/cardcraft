@@ -1,0 +1,12 @@
+# Shared-hosting helper: serve the app from /public even when the domain root is the project root
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/ [L]
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+# Never expose internals
+<FilesMatch "^(\.env.*|composer\.(json|lock)|artisan|phpunit\.xml)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
